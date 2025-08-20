@@ -1,0 +1,14 @@
+[
+  {
+    "displayText": "List all providers",
+    "intelligentQuery": "List the names of all the providers mention in Knowledge base rendor all files and documents in the knowledge base and note your response must be in a user feriendly and understable format."
+  },
+  {
+    "displayText": "List all payers",
+    "intelligentQuery": "List the names of all the payer mention in knowledge base rendor all files and documents in the knowledge base and note your response must be in a user feriendly and understable format."
+  },
+  {
+    "displayText": "How to submit a void claim.",
+    "intelligentQuery": "Write down the complete process of submitting a void claim. Include all the steps and any necessary information that needs to be provided. Ensure that the response is clear and easy to understand."
+  }
+]
