@@ -36,7 +36,7 @@ class MyDataSource(DataSource):
 
     def __init__(self, name: str = "ExcelKB"):
         super().__init__()
-        self._name = name      
+        self._name = name    
         
         os.makedirs(self.DATA_DIR, exist_ok=True)
         os.makedirs(self.VECTOR_DIR, exist_ok=True)
@@ -226,6 +226,9 @@ class MyDataSource(DataSource):
             logging.info(f"[INFO] Relevance check failed - Overall: {relevance_score:.3f}")
         return is_relevant
     
+
+
+
 
 
 

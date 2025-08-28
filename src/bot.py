@@ -112,7 +112,7 @@ async def on_message(context: TurnContext, state: TurnState):
     
     # After potentially modifying the query, we explicitly call the AI to continue the processing chain.
     await bot_app.ai.run(context, state)
-    return True # Signify that the activity has been handled
+    return True 
 
 @bot_app.error
 async def on_error(context: TurnContext, error: Exception):
@@ -128,6 +128,18 @@ async def feedback_loop(
 ):
     # Add custom feedback process logic here.
     print(f"Your feedback is:\n{json.dumps(asdict(feedback_loop_data), indent=4)}")
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
